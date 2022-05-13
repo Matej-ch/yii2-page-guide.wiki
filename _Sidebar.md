@@ -1,9 +1,9 @@
 [Home](Home)
 
-Requirements
+[](Requirements)
 
-Installation
+[Installation](Installation)
 
-Setup
+[Setup](Setup)
 
-Usage
+[Usage](Usage)
